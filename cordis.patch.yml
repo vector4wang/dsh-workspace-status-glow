@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-status-glow
+      name: 'dsh-workspace-status-glow'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace activity glow",
+    "description": "Lights up the sidebar's workspace rows and session rows. A directory glows cyber cyan while any session inside it is running, waiting for your approval or answer, or finished with an unread result, with a full-height bar on its leading edge; when several directories are active, the light alternates between them in display order. Session rows glow by state: blue running, amber waiting for you, emerald for a finished unread turn, and rose when that turn failed. Session rows are the second level: their leading mark is a clearly shorter 2x8px tick, with a tighter wash and sweep. A light band sweeps across each row. Folded directories keep glowing. Read-only: no session data is changed and no existing status text is replaced. Turn the bundle off to restore the plain sidebar.",
+    "detail": "docs/DETAIL.md"
+  }
+}

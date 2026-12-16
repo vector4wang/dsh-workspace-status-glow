@@ -1,0 +1,68 @@
+{
+  "name": "dsh-workspace-status-glow",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Neon activity light for the DeepSeek Harness sidebar: active workspace directories glow cyan in turn, and session rows glow blue, amber, green, or rose by state.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "test",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "vector4wang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vector4wang/dsh-workspace-status-glow.git"
+  },
+  "homepage": "https://github.com/vector4wang/dsh-workspace-status-glow#readme",
+  "bugs": {
+    "url": "https://github.com/vector4wang/dsh-workspace-status-glow/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "status",
+    "ui",
+    "activity"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check client.js && node --check index.js"
+  }
+}
