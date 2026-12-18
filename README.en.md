@@ -4,7 +4,7 @@ A neon "activity light" for the DeepSeek Harness sidebar: see which workspace di
 
 Requires DSH `^0.3.0-rc.2`. Client-only and read-only; no dependencies and no build step.
 
-![Sidebar rows glowing by activity state](docs/preview.svg)
+![Actual screenshot: active directories glowing cyber cyan and running sessions with short electric-blue ticks](docs/status.jpg)
 
 ## Install
 
@@ -25,6 +25,8 @@ dsh plugin --profile <profile> add /path/to/dsh-workspace-status-glow
 Refresh or reopen the DSH window after installing. Turn the bundle off in **Plugins → Installed** to restore the plain sidebar.
 
 ## What it shows
+
+![State colour overview: cyan directories and blue, amber, emerald session rows](docs/preview.svg)
 
 ### Directory rows (cyber cyan)
 

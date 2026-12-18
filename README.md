@@ -4,7 +4,7 @@
 
 需要 DSH `^0.3.0-rc.2`。纯客户端、只读，无依赖、无构建步骤。
 
-![按活动状态发光的侧边栏行](docs/preview.svg)
+![真实效果截图：活跃目录赛博青流光，运行中会话电光蓝短色条](docs/status.jpg)
 
 ## 安装
 
@@ -25,6 +25,8 @@ dsh plugin --profile <profile> add /path/to/dsh-workspace-status-glow
 安装后刷新或重开 DSH 窗口即可看到效果；在 **插件 → 已安装** 里停用本插件即恢复原样侧边栏。
 
 ## 效果
+
+![各状态配色示意：青色目录行，以及蓝、琥珀、绿的会话行](docs/preview.svg)
 
 ### 目录行（赛博青）
 
